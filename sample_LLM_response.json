@@ -1,0 +1,43 @@
+{
+    "status": "completed",
+    "continuation_ids": [
+      "v1_ChdnSkF2YTRiZUotZmNxZmtQbHEyanVBWRIXZ0pBdmE0YmVKLWZjcWZrUGxxMmp1QVk"
+    ],
+    "created": "2026-12-26T10:01:38Z",
+    "id": "v1_ChdnSkF2YTRiZUotZmNxZmtQbHEyanVBWRIXZ0pBdmE0YmVKLWZjcWZrUGxxMmp1QVk",
+    "model": "gemini-3.5-flash-lite",
+    "output_text": "Think of **AI (Artificial Intelligence)** as **teaching a computer to think and learn like a human.**\n\nNormally, computers only do what we program them to do step-by-step. If you don't write the exact code for it, the computer can't do it. \n\nWith AI, instead of giving the computer a strict set of rules, we give it **lots of data (information)** and let it figure things out on its own.\n\n### Here are 3 simple examples you probably use every day:\n\n1. **Netflix or YouTube Recommendations:** How do they know what movies or videos you like? AI watches what you watch, compares it to millions of other people, and guesses what you'll want to see next.\n2. **Phone Face Unlock:** Your phone usesAI to look at your face. Even if you wear glasses, grow a beard, or turn off the lights, the AI recognizes it's still you.\n3. **Spell Check and Auto-complete:** When you type a text message and the phone finishes the sentence for you, that’s AI predicting what you want to say based on what you’ve typed before.\n\n### In short:\n* **Old computers:** Followed strict recipes.\n* **AI computers:** Learn from experience, make guesses, and get better the more they practice. \n\nIt’s not actually \"smart\" like a human—it doesn't have feelings or truly understand things—it's just really, really good at math and pattern-recognition at super-fast speeds!",
+    "service_tier": "standard",
+    "steps": [
+      {
+        "signature": "EqQBCqEBAVjVB3uHmAxEYMsnwMGOx7BQAqTCd0db9Y+jNivngjDTluaaaJgrYwuhvNOXF+0BxLSZhTgk6no9QqIvh9ioKnp6OiK2QWOWAXB4Edy38ASoWxzxYCvCqfLmHFGNuJ8eF1w4tVgDZobFkJKSKjbFAgKXrgYClL/iWM3du4oa40t7HNT4VkPJy8TOEbazz8vHB1cKR1AOdiEeOgrIHW/MkP8=",
+        "type": "thought"
+      },
+      {
+        "content": [
+          {
+            "text": "Think of **AI (Artificial Intelligence)** as **teaching a computer to think and learn like a human.**\n\nNormally, computers only do what we program them to do step-by-step. If you don't write the exact code for it, the computer can't do it. \n\nWith AI, instead of giving the computer a strict set of rules, we give it **lots of data (information)** and let it figure things out on its own.\n\n### Here are 3 simple examples you probably use every day:\n\n1. **Netflix or YouTube Recommendations:** How do they know what movies or videos you like? AI watches what you watch, compares it to millions of other people, and guesses what you'll want to see next.\n2. **Phone Face Unlock:** Your phone uses AI to look at your face. Even if you wear glasses, grow a beard, or turn off the lights, the AI recognizes it's still you.\n3. **Spell Check and Auto-complete:** When you type a text message and the phone finishes the sentence for you, that’s AI predicting what you want to say based on what you’ve typed before.\n\n### In short:\n* **Old computers:** Followed strict recipes.\n* **AI computers:** Learn from experience, make guesses, and get better the more they practice. \n\nIt’s not actually \"smart\" like a human—it doesn't have feelings or truly understand things—it's just really, really good at math and pattern-recognition at super-fast speeds!",
+            "type": "text"
+          }
+        ],
+        "type": "model_output"
+      }
+    ],
+    "updated": "2026-12-26T10:01:38Z",
+    "usage": {
+      "initial_input_tokens": 6,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 6
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_input_tokens": 6,
+      "total_output_tokens": 324,
+      "total_thought_tokens": 0,
+      "total_tokens": 330,
+      "total_tool_use_tokens": 0
+    },
+    "object": "interaction"
+  }
