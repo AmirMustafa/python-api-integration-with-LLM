@@ -2,6 +2,8 @@
 import os
 from dotenv import load_dotenv
 from google import genai
+from rich.console import Console
+# from rich.markdown import Markdown
 
 # 2. Read your key from .env file
 load_dotenv()
@@ -23,4 +25,7 @@ response = client.interactions.create(
 )
 
 # 6. Print the answer
-print(response)
+# print(response)
+console = Console()
+console.print_json(response.model_dump_json(exclude_none=True))
+# console.print(Markdown(response.output_text))
