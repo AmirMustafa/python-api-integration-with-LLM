@@ -12,7 +12,7 @@ if not api_key:
 client = genai.Client(api_key=api_key) # connection to the API
 MODEL = "gemini-3.5-flash-lite"
 
-def ask(prompt, system=None, max_tokens=500, thinking="minimum", model=MODEL):
+def ask(prompt, system=None, max_tokens=500, thinking="minimal", model=MODEL):
     """Send a prompt to the model and return the response."""
     request = {
         "model": model,
