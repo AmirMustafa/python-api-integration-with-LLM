@@ -1,4 +1,4 @@
-from common import client, MODEL
+from common.common import client, MODEL
 
 response = client.interactions.create(
     model=MODEL,
