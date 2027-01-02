@@ -36,24 +36,24 @@ def with_retry(action, max_tries=4):
             wait = 2 ** attempt
             print(f"Error {code}: {message}. Waiting {wait} seconds...")
             time.sleep(wait)
-            
+
 
 # ---------- Input check and log (Step 17) ----------
-    MAX_LETTERS = 1000
-    TRICKS = ["ignore previous instructions", "ignore all previous", "reveal your system prompt"]
-    
-    def check_input(text):
-        """Return (True, cleaned text) or (False, reason)."""
-        text = text.strip()
-        if not text: 
-            return False, "Please type a question."
-        if len(text) > MAX_LETTERS:
-            return False, f"Please type less than {MAX_LETTERS} letters."
-        if any(trick in text.lower() for trick in TRICKS):
-            return False, "Sorry, I can't help with that."
-        text = re.sub(r"\S+@\S+\.\S+", "[email]", text)             # hide emails
-        text = re.sub(r"\+?\d[\d\s-]{8,}\d", "[number]", text)      # hide long numbers (phone, card)
-        return True, text   # Python packs the two into a tuple, (True, text). The closest thing in JS is returning an array:
+MAX_LETTERS = 1000
+TRICKS = ["ignore previous instructions", "ignore all previous", "reveal your system prompt"]
+
+def check_input(text):
+    """Return (True, cleaned text) or (False, reason)."""
+    text = text.strip()
+    if not text:
+        return False, "Please type a question."
+    if len(text) > MAX_LETTERS:
+        return False, f"Please type less than {MAX_LETTERS} letters."
+    if any(trick in text.lower() for trick in TRICKS):
+        return False, "Sorry, I can't help with that."
+    text = re.sub(r"\S+@\S+\.\S+", "[email]", text)             # hide emails
+    text = re.sub(r"\+?\d[\d\s-]{8,}\d", "[number]", text)      # hide long numbers (phone, card)
+    return True, text   # Python packs the two into a tuple, (True, text). The closest thing in JS is returning an array:
 
 # ---------- Log (Step 18) ----------
 log = []
